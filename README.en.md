@@ -1,8 +1,8 @@
 # C-Safe: A Safety-Enhancement Proposal for the C Language
 
 <p align="right">
-  <a href="README.en.md"><img src="https://img.shields.io/badge/lang-English-blue?style=flat-square" alt="English"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red?style=flat-square" alt="中文"></a>
+  <a href="README.en.md"><img src="images/lang-en.svg" alt="English"></a>
+  <a href="README.md"><img src="images/lang-zh.svg" alt="中文"></a>
 </p>
 
 > **Research direction:** Exploring the possibility of introducing memory-safety mechanisms into the C language
