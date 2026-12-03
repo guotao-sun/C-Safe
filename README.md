@@ -1,5 +1,10 @@
 # C-Safe：面向 C 语言的安全增强构想
 
+<p align="right">
+  <a href="README.en.md"><img src="https://img.shields.io/badge/lang-English-blue?style=flat-square" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87-red?style=flat-square" alt="中文"></a>
+</p>
+
 > **研究方向：** 探索为 C 语言引入内存安全增强机制的可能性
 > **文档版本：** 概念构想 v0.1
 > **技术方向：** 初步考虑基于 Clang/LLVM 进行探索
